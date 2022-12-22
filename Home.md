@@ -37,3 +37,10 @@ Tables in the wiki:
          <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
       </a>
 </div>
+
+***
+| col1 | col2| col3 |
+--- | --- | ---
+| col1 text | col2 text | col3  text |
+
+***

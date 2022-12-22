@@ -1,4 +1,8 @@
 Welcome to the content wiki!
+# Table of Contents
+1. [My Topic Title](#heading-1)
+2. [My topic subtitle](#heading-3)
+
 
 # heading 1
 ## heading 2
